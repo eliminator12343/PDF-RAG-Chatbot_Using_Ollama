@@ -37,9 +37,6 @@ PDF-RAG-Chatbot_Using_Ollama/
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
-├── temp/
-├── chroma_db/
-└── screenshots/
 ```
 
 ---
